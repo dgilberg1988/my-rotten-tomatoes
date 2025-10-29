@@ -1,0 +1,1646 @@
+[
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 83,
+    "audienceScore": 89,
+    "reviewCount": 1510068,
+    "combinedScore": 86.0,
+    "plot": "A critically acclaimed drama film from 1994.",
+    "seen": false
+  },
+  {
+    "id": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 86,
+    "audienceScore": 77,
+    "reviewCount": 868317,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed crime film from 1972.",
+    "seen": false
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 82,
+    "reviewCount": 1961237,
+    "combinedScore": 77.5,
+    "plot": "A critically acclaimed action film from 2008.",
+    "seen": false
+  },
+  {
+    "id": 4,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 85,
+    "audienceScore": 83,
+    "reviewCount": 178121,
+    "combinedScore": 84.0,
+    "plot": "A critically acclaimed crime film from 1994.",
+    "seen": false
+  },
+  {
+    "id": 5,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 88,
+    "reviewCount": 1674429,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed drama film from 1994.",
+    "seen": false
+  },
+  {
+    "id": 6,
+    "title": "Inception",
+    "year": 2010,
+    "genre": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 69,
+    "audienceScore": 80,
+    "reviewCount": 2297025,
+    "combinedScore": 74.5,
+    "plot": "A critically acclaimed action film from 2010.",
+    "seen": false
+  },
+  {
+    "id": 7,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": [
+      "action",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 76,
+    "reviewCount": 1384454,
+    "combinedScore": 74.5,
+    "plot": "A critically acclaimed action film from 1999.",
+    "seen": false
+  },
+  {
+    "id": 8,
+    "title": "Goodfellas",
+    "year": 1990,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 95,
+    "audienceScore": 86,
+    "reviewCount": 1123719,
+    "combinedScore": 90.5,
+    "plot": "A critically acclaimed crime film from 1990.",
+    "seen": false
+  },
+  {
+    "id": 9,
+    "title": "Parasite",
+    "year": 2019,
+    "genre": [
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 80,
+    "audienceScore": 95,
+    "reviewCount": 214890,
+    "combinedScore": 87.5,
+    "plot": "A critically acclaimed drama film from 2019.",
+    "seen": false
+  },
+  {
+    "id": 10,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": [
+      "adventure",
+      "drama",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 90,
+    "reviewCount": 2216995,
+    "combinedScore": 78.5,
+    "plot": "A critically acclaimed adventure film from 2014.",
+    "seen": false
+  },
+  {
+    "id": 11,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": [
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 83,
+    "audienceScore": 80,
+    "reviewCount": 983581,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed action film from 2000.",
+    "seen": false
+  },
+  {
+    "id": 12,
+    "title": "The Lion King",
+    "year": 1994,
+    "genre": [
+      "animation",
+      "adventure",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512070679280-1a45923e0e34?w=300&h=450&fit=crop",
+    "criticScore": 98,
+    "audienceScore": 86,
+    "reviewCount": 1602258,
+    "combinedScore": 92.0,
+    "plot": "A critically acclaimed animation film from 1994.",
+    "seen": false
+  },
+  {
+    "id": 13,
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "genre": [
+      "drama",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 99,
+    "audienceScore": 79,
+    "reviewCount": 1042424,
+    "combinedScore": 89.0,
+    "plot": "A critically acclaimed drama film from 1998.",
+    "seen": false
+  },
+  {
+    "id": 14,
+    "title": "Spirited Away",
+    "year": 2001,
+    "genre": [
+      "animation",
+      "adventure",
+      "family"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512070679280-1a45923e0e34?w=300&h=450&fit=crop",
+    "criticScore": 71,
+    "audienceScore": 84,
+    "reviewCount": 1604737,
+    "combinedScore": 77.5,
+    "plot": "A critically acclaimed animation film from 2001.",
+    "seen": false
+  },
+  {
+    "id": 15,
+    "title": "The Green Mile",
+    "year": 1999,
+    "genre": [
+      "crime",
+      "drama",
+      "fantasy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 76,
+    "audienceScore": 75,
+    "reviewCount": 1572159,
+    "combinedScore": 75.5,
+    "plot": "A critically acclaimed crime film from 1999.",
+    "seen": false
+  },
+  {
+    "id": 16,
+    "title": "Back to the Future",
+    "year": 1985,
+    "genre": [
+      "adventure",
+      "comedy",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 88,
+    "audienceScore": 78,
+    "reviewCount": 666275,
+    "combinedScore": 83.0,
+    "plot": "A critically acclaimed adventure film from 1985.",
+    "seen": false
+  },
+  {
+    "id": 17,
+    "title": "The Prestige",
+    "year": 2006,
+    "genre": [
+      "drama",
+      "mystery",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 65,
+    "audienceScore": 89,
+    "reviewCount": 860997,
+    "combinedScore": 77.0,
+    "plot": "A critically acclaimed drama film from 2006.",
+    "seen": false
+  },
+  {
+    "id": 18,
+    "title": "Whiplash",
+    "year": 2014,
+    "genre": [
+      "drama",
+      "music"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 75,
+    "audienceScore": 94,
+    "reviewCount": 1095773,
+    "combinedScore": 84.5,
+    "plot": "A critically acclaimed drama film from 2014.",
+    "seen": false
+  },
+  {
+    "id": 19,
+    "title": "The Departed",
+    "year": 2006,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 74,
+    "audienceScore": 72,
+    "reviewCount": 2342872,
+    "combinedScore": 73.0,
+    "plot": "A critically acclaimed crime film from 2006.",
+    "seen": false
+  },
+  {
+    "id": 20,
+    "title": "Alien",
+    "year": 1979,
+    "genre": [
+      "horror",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 87,
+    "audienceScore": 75,
+    "reviewCount": 1182104,
+    "combinedScore": 81.0,
+    "plot": "A critically acclaimed horror film from 1979.",
+    "seen": false
+  },
+  {
+    "id": 21,
+    "title": "Joker",
+    "year": 2019,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 91,
+    "audienceScore": 80,
+    "reviewCount": 1931417,
+    "combinedScore": 85.5,
+    "plot": "A critically acclaimed crime film from 2019.",
+    "seen": false
+  },
+  {
+    "id": 22,
+    "title": "Toy Story",
+    "year": 1995,
+    "genre": [
+      "animation",
+      "adventure",
+      "comedy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512070679280-1a45923e0e34?w=300&h=450&fit=crop",
+    "criticScore": 69,
+    "audienceScore": 72,
+    "reviewCount": 2107316,
+    "combinedScore": 70.5,
+    "plot": "A critically acclaimed animation film from 1995.",
+    "seen": false
+  },
+  {
+    "id": 23,
+    "title": "Braveheart",
+    "year": 1995,
+    "genre": [
+      "biography",
+      "drama",
+      "history"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?w=300&h=450&fit=crop",
+    "criticScore": 74,
+    "audienceScore": 86,
+    "reviewCount": 2466882,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed biography film from 1995.",
+    "seen": false
+  },
+  {
+    "id": 24,
+    "title": "Amadeus",
+    "year": 1984,
+    "genre": [
+      "biography",
+      "drama",
+      "music"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?w=300&h=450&fit=crop",
+    "criticScore": 77,
+    "audienceScore": 85,
+    "reviewCount": 1109947,
+    "combinedScore": 81.0,
+    "plot": "A critically acclaimed biography film from 1984.",
+    "seen": false
+  },
+  {
+    "id": 25,
+    "title": "Coco",
+    "year": 2017,
+    "genre": [
+      "animation",
+      "adventure",
+      "family"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512070679280-1a45923e0e34?w=300&h=450&fit=crop",
+    "criticScore": 69,
+    "audienceScore": 89,
+    "reviewCount": 1634130,
+    "combinedScore": 79.0,
+    "plot": "A critically acclaimed animation film from 2017.",
+    "seen": false
+  },
+  {
+    "id": 26,
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genre": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 91,
+    "audienceScore": 86,
+    "reviewCount": 518855,
+    "combinedScore": 88.5,
+    "plot": "A critically acclaimed action film from 2015.",
+    "seen": false
+  },
+  {
+    "id": 27,
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 68,
+    "audienceScore": 79,
+    "reviewCount": 1495892,
+    "combinedScore": 73.5,
+    "plot": "A critically acclaimed crime film from 1992.",
+    "seen": false
+  },
+  {
+    "id": 28,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "genre": [
+      "action",
+      "drama",
+      "mystery"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 86,
+    "audienceScore": 93,
+    "reviewCount": 1663732,
+    "combinedScore": 89.5,
+    "plot": "A critically acclaimed action film from 2017.",
+    "seen": false
+  },
+  {
+    "id": 29,
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "genre": [
+      "adventure",
+      "drama",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 98,
+    "audienceScore": 91,
+    "reviewCount": 2121039,
+    "combinedScore": 94.5,
+    "plot": "A critically acclaimed adventure film from 2009.",
+    "seen": false
+  },
+  {
+    "id": 30,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genre": [
+      "adventure",
+      "comedy",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 79,
+    "audienceScore": 79,
+    "reviewCount": 243409,
+    "combinedScore": 79.0,
+    "plot": "A critically acclaimed adventure film from 2014.",
+    "seen": false
+  },
+  {
+    "id": 31,
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 89,
+    "audienceScore": 88,
+    "reviewCount": 839509,
+    "combinedScore": 88.5,
+    "plot": "A critically acclaimed crime film from 2007.",
+    "seen": false
+  },
+  {
+    "id": 32,
+    "title": "Dune",
+    "year": 2021,
+    "genre": [
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 71,
+    "audienceScore": 89,
+    "reviewCount": 767274,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed action film from 2021.",
+    "seen": false
+  },
+  {
+    "id": 33,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "genre": [
+      "animation",
+      "action",
+      "adventure"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512070679280-1a45923e0e34?w=300&h=450&fit=crop",
+    "criticScore": 85,
+    "audienceScore": 81,
+    "reviewCount": 2080698,
+    "combinedScore": 83.0,
+    "plot": "A critically acclaimed animation film from 2018.",
+    "seen": false
+  },
+  {
+    "id": 34,
+    "title": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "genre": [
+      "action",
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 89,
+    "audienceScore": 71,
+    "reviewCount": 1521114,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed action film from 2003.",
+    "seen": false
+  },
+  {
+    "id": 35,
+    "title": "Get Out",
+    "year": 2017,
+    "genre": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 91,
+    "audienceScore": 76,
+    "reviewCount": 1852887,
+    "combinedScore": 83.5,
+    "plot": "A critically acclaimed horror film from 2017.",
+    "seen": false
+  },
+  {
+    "id": 36,
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 92,
+    "audienceScore": 95,
+    "reviewCount": 2121210,
+    "combinedScore": 93.5,
+    "plot": "A critically acclaimed drama film from 2007.",
+    "seen": false
+  },
+  {
+    "id": 37,
+    "title": "The Social Network",
+    "year": 2010,
+    "genre": [
+      "biography",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?w=300&h=450&fit=crop",
+    "criticScore": 95,
+    "audienceScore": 70,
+    "reviewCount": 375766,
+    "combinedScore": 82.5,
+    "plot": "A critically acclaimed biography film from 2010.",
+    "seen": false
+  },
+  {
+    "id": 38,
+    "title": "Shutter Island",
+    "year": 2010,
+    "genre": [
+      "mystery",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1504754524776-8f4f3779077d?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 71,
+    "reviewCount": 337346,
+    "combinedScore": 72.0,
+    "plot": "A critically acclaimed mystery film from 2010.",
+    "seen": false
+  },
+  {
+    "id": 39,
+    "title": "Her",
+    "year": 2013,
+    "genre": [
+      "drama",
+      "romance",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 78,
+    "audienceScore": 96,
+    "reviewCount": 774134,
+    "combinedScore": 87.0,
+    "plot": "A critically acclaimed drama film from 2013.",
+    "seen": false
+  },
+  {
+    "id": 40,
+    "title": "Arrival",
+    "year": 2016,
+    "genre": [
+      "drama",
+      "mystery",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 65,
+    "audienceScore": 72,
+    "reviewCount": 1436327,
+    "combinedScore": 68.5,
+    "plot": "A critically acclaimed drama film from 2016.",
+    "seen": false
+  },
+  {
+    "id": 41,
+    "title": "La La Land",
+    "year": 2016,
+    "genre": [
+      "comedy",
+      "drama",
+      "music"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 91,
+    "audienceScore": 72,
+    "reviewCount": 618036,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed comedy film from 2016.",
+    "seen": false
+  },
+  {
+    "id": 42,
+    "title": "A Separation",
+    "year": 2011,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 96,
+    "audienceScore": 80,
+    "reviewCount": 2395611,
+    "combinedScore": 88.0,
+    "plot": "A critically acclaimed drama film from 2011.",
+    "seen": false
+  },
+  {
+    "id": 43,
+    "title": "Moonlight",
+    "year": 2016,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 93,
+    "audienceScore": 93,
+    "reviewCount": 1648376,
+    "combinedScore": 93.0,
+    "plot": "A critically acclaimed drama film from 2016.",
+    "seen": false
+  },
+  {
+    "id": 44,
+    "title": "Portrait of a Lady on Fire",
+    "year": 2019,
+    "genre": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 85,
+    "audienceScore": 70,
+    "reviewCount": 1490814,
+    "combinedScore": 77.5,
+    "plot": "A critically acclaimed drama film from 2019.",
+    "seen": false
+  },
+  {
+    "id": 45,
+    "title": "The Handmaiden",
+    "year": 2016,
+    "genre": [
+      "drama",
+      "romance",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 79,
+    "reviewCount": 2282105,
+    "combinedScore": 76.0,
+    "plot": "A critically acclaimed drama film from 2016.",
+    "seen": false
+  },
+  {
+    "id": 46,
+    "title": "Pan's Labyrinth",
+    "year": 2006,
+    "genre": [
+      "drama",
+      "fantasy",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 84,
+    "audienceScore": 81,
+    "reviewCount": 2474321,
+    "combinedScore": 82.5,
+    "plot": "A critically acclaimed drama film from 2006.",
+    "seen": false
+  },
+  {
+    "id": 47,
+    "title": "City of God",
+    "year": 2002,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 82,
+    "audienceScore": 91,
+    "reviewCount": 626706,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed crime film from 2002.",
+    "seen": false
+  },
+  {
+    "id": 48,
+    "title": "Oldboy",
+    "year": 2003,
+    "genre": [
+      "action",
+      "drama",
+      "mystery"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 69,
+    "audienceScore": 84,
+    "reviewCount": 823238,
+    "combinedScore": 76.5,
+    "plot": "A critically acclaimed action film from 2003.",
+    "seen": false
+  },
+  {
+    "id": 49,
+    "title": "The Lives of Others",
+    "year": 2006,
+    "genre": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 97,
+    "audienceScore": 82,
+    "reviewCount": 1695022,
+    "combinedScore": 89.5,
+    "plot": "A critically acclaimed drama film from 2006.",
+    "seen": false
+  },
+  {
+    "id": 50,
+    "title": "Cinema Paradiso",
+    "year": 1988,
+    "genre": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 68,
+    "audienceScore": 92,
+    "reviewCount": 492368,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed drama film from 1988.",
+    "seen": false
+  },
+  {
+    "id": 51,
+    "title": "Casablanca",
+    "year": 1942,
+    "genre": [
+      "drama",
+      "romance",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 70,
+    "audienceScore": 72,
+    "reviewCount": 2257079,
+    "combinedScore": 71.0,
+    "plot": "A critically acclaimed drama film from 1942.",
+    "seen": false
+  },
+  {
+    "id": 52,
+    "title": "Psycho",
+    "year": 1960,
+    "genre": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 79,
+    "audienceScore": 94,
+    "reviewCount": 681561,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed horror film from 1960.",
+    "seen": false
+  },
+  {
+    "id": 53,
+    "title": "Rear Window",
+    "year": 1954,
+    "genre": [
+      "mystery",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1504754524776-8f4f3779077d?w=300&h=450&fit=crop",
+    "criticScore": 83,
+    "audienceScore": 100,
+    "reviewCount": 331258,
+    "combinedScore": 91.5,
+    "plot": "A critically acclaimed mystery film from 1954.",
+    "seen": false
+  },
+  {
+    "id": 54,
+    "title": "12 Angry Men",
+    "year": 1957,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 94,
+    "reviewCount": 1185878,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed crime film from 1957.",
+    "seen": false
+  },
+  {
+    "id": 55,
+    "title": "2001: A Space Odyssey",
+    "year": 1968,
+    "genre": [
+      "adventure",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 68,
+    "audienceScore": 71,
+    "reviewCount": 454678,
+    "combinedScore": 69.5,
+    "plot": "A critically acclaimed adventure film from 1968.",
+    "seen": false
+  },
+  {
+    "id": 56,
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "genre": [
+      "drama",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 95,
+    "audienceScore": 90,
+    "reviewCount": 2470727,
+    "combinedScore": 92.5,
+    "plot": "A critically acclaimed drama film from 1979.",
+    "seen": false
+  },
+  {
+    "id": 57,
+    "title": "Taxi Driver",
+    "year": 1976,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 81,
+    "audienceScore": 100,
+    "reviewCount": 828325,
+    "combinedScore": 90.5,
+    "plot": "A critically acclaimed crime film from 1976.",
+    "seen": false
+  },
+  {
+    "id": 58,
+    "title": "Blade Runner",
+    "year": 1982,
+    "genre": [
+      "action",
+      "drama",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 100,
+    "audienceScore": 90,
+    "reviewCount": 340444,
+    "combinedScore": 95.0,
+    "plot": "A critically acclaimed action film from 1982.",
+    "seen": false
+  },
+  {
+    "id": 59,
+    "title": "The Shining",
+    "year": 1980,
+    "genre": [
+      "drama",
+      "horror"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 85,
+    "audienceScore": 88,
+    "reviewCount": 1298827,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed drama film from 1980.",
+    "seen": false
+  },
+  {
+    "id": 60,
+    "title": "Dr. Strangelove",
+    "year": 1964,
+    "genre": [
+      "comedy",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 71,
+    "audienceScore": 99,
+    "reviewCount": 1974273,
+    "combinedScore": 85.0,
+    "plot": "A critically acclaimed comedy film from 1964.",
+    "seen": false
+  },
+  {
+    "id": 61,
+    "title": "The Great Dictator",
+    "year": 1940,
+    "genre": [
+      "comedy",
+      "drama",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 83,
+    "audienceScore": 90,
+    "reviewCount": 1766170,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed comedy film from 1940.",
+    "seen": false
+  },
+  {
+    "id": 62,
+    "title": "Modern Times",
+    "year": 1936,
+    "genre": [
+      "comedy",
+      "drama",
+      "family"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 97,
+    "audienceScore": 73,
+    "reviewCount": 1694236,
+    "combinedScore": 85.0,
+    "plot": "A critically acclaimed comedy film from 1936.",
+    "seen": false
+  },
+  {
+    "id": 63,
+    "title": "City Lights",
+    "year": 1931,
+    "genre": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 100,
+    "audienceScore": 83,
+    "reviewCount": 1723052,
+    "combinedScore": 91.5,
+    "plot": "A critically acclaimed comedy film from 1931.",
+    "seen": false
+  },
+  {
+    "id": 64,
+    "title": "The Kid",
+    "year": 1921,
+    "genre": [
+      "comedy",
+      "drama",
+      "family"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 73,
+    "audienceScore": 80,
+    "reviewCount": 2019708,
+    "combinedScore": 76.5,
+    "plot": "A critically acclaimed comedy film from 1921.",
+    "seen": false
+  },
+  {
+    "id": 65,
+    "title": "The Gold Rush",
+    "year": 1925,
+    "genre": [
+      "adventure",
+      "comedy",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 98,
+    "audienceScore": 87,
+    "reviewCount": 2203174,
+    "combinedScore": 92.5,
+    "plot": "A critically acclaimed adventure film from 1925.",
+    "seen": false
+  },
+  {
+    "id": 66,
+    "title": "Sunset Boulevard",
+    "year": 1950,
+    "genre": [
+      "drama",
+      "film-noir"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 71,
+    "audienceScore": 80,
+    "reviewCount": 1320864,
+    "combinedScore": 75.5,
+    "plot": "A critically acclaimed drama film from 1950.",
+    "seen": false
+  },
+  {
+    "id": 67,
+    "title": "All About Eve",
+    "year": 1950,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 94,
+    "reviewCount": 2047512,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed drama film from 1950.",
+    "seen": false
+  },
+  {
+    "id": 68,
+    "title": "Vertigo",
+    "year": 1958,
+    "genre": [
+      "mystery",
+      "romance",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1504754524776-8f4f3779077d?w=300&h=450&fit=crop",
+    "criticScore": 92,
+    "audienceScore": 73,
+    "reviewCount": 2491801,
+    "combinedScore": 82.5,
+    "plot": "A critically acclaimed mystery film from 1958.",
+    "seen": false
+  },
+  {
+    "id": 69,
+    "title": "North by Northwest",
+    "year": 1959,
+    "genre": [
+      "action",
+      "adventure",
+      "mystery"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 85,
+    "audienceScore": 73,
+    "reviewCount": 316963,
+    "combinedScore": 79.0,
+    "plot": "A critically acclaimed action film from 1959.",
+    "seen": false
+  },
+  {
+    "id": 70,
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "genre": [
+      "adventure",
+      "biography",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 68,
+    "audienceScore": 95,
+    "reviewCount": 975500,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed adventure film from 1962.",
+    "seen": false
+  },
+  {
+    "id": 71,
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "genre": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 99,
+    "audienceScore": 88,
+    "reviewCount": 2223206,
+    "combinedScore": 93.5,
+    "plot": "A critically acclaimed drama film from 1997.",
+    "seen": false
+  },
+  {
+    "id": 72,
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "genre": [
+      "drama",
+      "romance",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 65,
+    "audienceScore": 96,
+    "reviewCount": 1052545,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed drama film from 2004.",
+    "seen": false
+  },
+  {
+    "id": 73,
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 82,
+    "audienceScore": 98,
+    "reviewCount": 637170,
+    "combinedScore": 90.0,
+    "plot": "A critically acclaimed drama film from 2000.",
+    "seen": false
+  },
+  {
+    "id": 74,
+    "title": "American History X",
+    "year": 1998,
+    "genre": [
+      "crime",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 82,
+    "reviewCount": 1471800,
+    "combinedScore": 74.5,
+    "plot": "A critically acclaimed crime film from 1998.",
+    "seen": false
+  },
+  {
+    "id": 75,
+    "title": "Trainspotting",
+    "year": 1996,
+    "genre": [
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 68,
+    "audienceScore": 88,
+    "reviewCount": 1126903,
+    "combinedScore": 78.0,
+    "plot": "A critically acclaimed drama film from 1996.",
+    "seen": false
+  },
+  {
+    "id": 76,
+    "title": "Fargo",
+    "year": 1996,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 77,
+    "audienceScore": 72,
+    "reviewCount": 1321366,
+    "combinedScore": 74.5,
+    "plot": "A critically acclaimed crime film from 1996.",
+    "seen": false
+  },
+  {
+    "id": 77,
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "genre": [
+      "comedy",
+      "crime"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 94,
+    "audienceScore": 73,
+    "reviewCount": 1081211,
+    "combinedScore": 83.5,
+    "plot": "A critically acclaimed comedy film from 1998.",
+    "seen": false
+  },
+  {
+    "id": 78,
+    "title": "Snatch",
+    "year": 2000,
+    "genre": [
+      "comedy",
+      "crime"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 80,
+    "reviewCount": 1243605,
+    "combinedScore": 73.5,
+    "plot": "A critically acclaimed comedy film from 2000.",
+    "seen": false
+  },
+  {
+    "id": 79,
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "genre": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 90,
+    "audienceScore": 96,
+    "reviewCount": 742643,
+    "combinedScore": 93.0,
+    "plot": "A critically acclaimed action film from 1998.",
+    "seen": false
+  },
+  {
+    "id": 80,
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "genre": [
+      "adventure",
+      "comedy",
+      "fantasy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 65,
+    "audienceScore": 77,
+    "reviewCount": 2346516,
+    "combinedScore": 71.0,
+    "plot": "A critically acclaimed adventure film from 1975.",
+    "seen": false
+  },
+  {
+    "id": 81,
+    "title": "Life of Brian",
+    "year": 1979,
+    "genre": [
+      "comedy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1518975776016-3531de1f8cec?w=300&h=450&fit=crop",
+    "criticScore": 78,
+    "audienceScore": 74,
+    "reviewCount": 1164355,
+    "combinedScore": 76.0,
+    "plot": "A critically acclaimed comedy film from 1979.",
+    "seen": false
+  },
+  {
+    "id": 82,
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "genre": [
+      "crime",
+      "drama",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 90,
+    "audienceScore": 86,
+    "reviewCount": 2380541,
+    "combinedScore": 88.0,
+    "plot": "A critically acclaimed crime film from 1971.",
+    "seen": false
+  },
+  {
+    "id": 83,
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "genre": [
+      "drama",
+      "war"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 78,
+    "audienceScore": 85,
+    "reviewCount": 359623,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed drama film from 1987.",
+    "seen": false
+  },
+  {
+    "id": 84,
+    "title": "Stand by Me",
+    "year": 1986,
+    "genre": [
+      "adventure",
+      "drama"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 66,
+    "audienceScore": 95,
+    "reviewCount": 2275599,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed adventure film from 1986.",
+    "seen": false
+  },
+  {
+    "id": 85,
+    "title": "The Princess Bride",
+    "year": 1987,
+    "genre": [
+      "adventure",
+      "family",
+      "fantasy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 87,
+    "audienceScore": 73,
+    "reviewCount": 2247711,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed adventure film from 1987.",
+    "seen": false
+  },
+  {
+    "id": 86,
+    "title": "Jurassic Park",
+    "year": 1993,
+    "genre": [
+      "action",
+      "adventure",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 92,
+    "audienceScore": 89,
+    "reviewCount": 1372808,
+    "combinedScore": 90.5,
+    "plot": "A critically acclaimed action film from 1993.",
+    "seen": false
+  },
+  {
+    "id": 87,
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "genre": [
+      "action",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 67,
+    "audienceScore": 97,
+    "reviewCount": 2342700,
+    "combinedScore": 82.0,
+    "plot": "A critically acclaimed action film from 1991.",
+    "seen": false
+  },
+  {
+    "id": 88,
+    "title": "Die Hard",
+    "year": 1988,
+    "genre": [
+      "action",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 79,
+    "audienceScore": 75,
+    "reviewCount": 2106533,
+    "combinedScore": 77.0,
+    "plot": "A critically acclaimed action film from 1988.",
+    "seen": false
+  },
+  {
+    "id": 89,
+    "title": "Indiana Jones and the Last Crusade",
+    "year": 1989,
+    "genre": [
+      "action",
+      "adventure"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 84,
+    "audienceScore": 89,
+    "reviewCount": 1801266,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed action film from 1989.",
+    "seen": false
+  },
+  {
+    "id": 90,
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "genre": [
+      "action",
+      "adventure"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 75,
+    "audienceScore": 100,
+    "reviewCount": 1546006,
+    "combinedScore": 87.5,
+    "plot": "A critically acclaimed action film from 1981.",
+    "seen": false
+  },
+  {
+    "id": 91,
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": 1980,
+    "genre": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 100,
+    "audienceScore": 92,
+    "reviewCount": 78519,
+    "combinedScore": 96.0,
+    "plot": "A critically acclaimed action film from 1980.",
+    "seen": false
+  },
+  {
+    "id": 92,
+    "title": "Star Wars: Episode IV - A New Hope",
+    "year": 1977,
+    "genre": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "poster": "https://images.unsplash.com/photo-1551632786-de41ec16a83f?w=300&h=450&fit=crop",
+    "criticScore": 66,
+    "audienceScore": 79,
+    "reviewCount": 2246642,
+    "combinedScore": 72.5,
+    "plot": "A critically acclaimed action film from 1977.",
+    "seen": false
+  },
+  {
+    "id": 93,
+    "title": "Jaws",
+    "year": 1975,
+    "genre": [
+      "adventure",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=300&h=450&fit=crop",
+    "criticScore": 89,
+    "audienceScore": 92,
+    "reviewCount": 2322505,
+    "combinedScore": 90.5,
+    "plot": "A critically acclaimed adventure film from 1975.",
+    "seen": false
+  },
+  {
+    "id": 94,
+    "title": "The Exorcist",
+    "year": 1973,
+    "genre": [
+      "horror"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 74,
+    "audienceScore": 86,
+    "reviewCount": 675238,
+    "combinedScore": 80.0,
+    "plot": "A critically acclaimed horror film from 1973.",
+    "seen": false
+  },
+  {
+    "id": 95,
+    "title": "The Thing",
+    "year": 1982,
+    "genre": [
+      "horror",
+      "mystery",
+      "sci-fi"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 79,
+    "audienceScore": 84,
+    "reviewCount": 2194927,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed horror film from 1982.",
+    "seen": false
+  },
+  {
+    "id": 96,
+    "title": "Halloween",
+    "year": 1978,
+    "genre": [
+      "horror",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 91,
+    "audienceScore": 72,
+    "reviewCount": 2356091,
+    "combinedScore": 81.5,
+    "plot": "A critically acclaimed horror film from 1978.",
+    "seen": false
+  },
+  {
+    "id": 97,
+    "title": "The Texas Chain Saw Massacre",
+    "year": 1974,
+    "genre": [
+      "horror"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 77,
+    "audienceScore": 84,
+    "reviewCount": 1626388,
+    "combinedScore": 80.5,
+    "plot": "A critically acclaimed horror film from 1974.",
+    "seen": false
+  },
+  {
+    "id": 98,
+    "title": "Night of the Living Dead",
+    "year": 1968,
+    "genre": [
+      "horror",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1509722741049-d7ef93392137?w=300&h=450&fit=crop",
+    "criticScore": 75,
+    "audienceScore": 98,
+    "reviewCount": 416978,
+    "combinedScore": 86.5,
+    "plot": "A critically acclaimed horror film from 1968.",
+    "seen": false
+  },
+  {
+    "id": 99,
+    "title": "Rosemary's Baby",
+    "year": 1968,
+    "genre": [
+      "drama",
+      "horror"
+    ],
+    "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=300&h=450&fit=crop",
+    "criticScore": 84,
+    "audienceScore": 74,
+    "reviewCount": 1720269,
+    "combinedScore": 79.0,
+    "plot": "A critically acclaimed drama film from 1968.",
+    "seen": false
+  },
+  {
+    "id": 100,
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "genre": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://images.unsplash.com/photo-1533097610208-d0db3814b9ad?w=300&h=450&fit=crop",
+    "criticScore": 83,
+    "audienceScore": 100,
+    "reviewCount": 2203335,
+    "combinedScore": 91.5,
+    "plot": "A critically acclaimed crime film from 1991.",
+    "seen": false
+  }
+]

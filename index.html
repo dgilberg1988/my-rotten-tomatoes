@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Rating Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="app">
+            <header class="app-header">
+                <div class="header-content">
+                    <h1>🎬 MOVIE EXPLORER</h1>
+                    <p class="tagline">JUST WATCH IT</p>
+                </div>
+                <div class="header-accent"></div>
+            </header>
+            
+            <!-- Filters Section -->
+            <div class="filters-section">
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="genreSelect">GENRE</label>
+                        <select id="genreSelect" class="filter-select">
+                            <option value="">All Genres</option>
+                            <option value="action">Action</option>
+                            <option value="comedy">Comedy</option>
+                            <option value="drama">Drama</option>
+                            <option value="horror">Horror</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="thriller">Thriller</option>
+                            <option value="romance">Romance</option>
+                            <option value="animation">Animation</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="statusFilter">STATUS</label>
+                        <select id="statusFilter" class="filter-select">
+                            <option value="all">All Movies</option>
+                            <option value="unseen">Haven't Seen</option>
+                            <option value="seen">Already Seen</option>
+                        </select>
+                    </div>
+                    
+                    <div class="search-group">
+                        <label for="searchInput">SEARCH</label>
+                        <input type="text" id="searchInput" placeholder="Search movies..." class="search-input">
+                    </div>
+                </div>
+                
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalMovies">0</span>
+                        <span class="stat-label">TOTAL</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="seenCount">0</span>
+                        <span class="stat-label">WATCHED</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="unseenCount">0</span>
+                        <span class="stat-label">TO WATCH</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movies List -->
+            <div class="movies-section">
+                <div class="section-header">
+                    <h2>TOP RATED MOVIES</h2>
+                    <div class="sort-options">
+                        <button class="sort-btn active" data-sort="combined">COMBINED SCORE</button>
+                        <button class="sort-btn" data-sort="critics">CRITICS</button>
+                        <button class="sort-btn" data-sort="audience">AUDIENCE</button>
+                    </div>
+                </div>
+                
+                <div class="loading-state" id="loadingState">
+                    <div class="nike-spinner"></div>
+                    <span>LOADING MOVIES...</span>
+                </div>
+                
+                <div class="movies-grid" id="moviesGrid">
+                    <!-- Movie cards will be populated here -->
+                </div>
+                
+                <button class="btn-load-more" id="loadMore" style="display: none;">
+                    LOAD MORE
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
